@@ -657,3 +657,4 @@
 0657-kernelbase-user-classes.patch
 0658-shell32-user-choice.patch
 0659-uxtheme-default-text-color.patch
+0660-version-info-by-handle.patch
